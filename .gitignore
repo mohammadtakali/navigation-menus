@@ -1,0 +1,22 @@
+# ── OS files ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editors / IDEs ──
+.vscode/
+.idea/
+*.swp
+*.sublime-workspace
+
+# ── Logs ──
+*.log
+
+# ── Environment / secrets ──
+.env
+.env.*
+
+# ── Temp / backup ──
+*.tmp
+*.bak
+*~
